@@ -1,11 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Kevin Sapp's retro-inspired software engineering portfolio homepage.">
+    <title>Home | Kevin Sapp</title>
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+
+    
 </head>
+
 <body>
-    <p>Client's name is Kevin Sapp</p>
+    <header class="site-header">
+        <h1 class="visually-hidden">Kevin Sapp's Portfolio</h1>
+
+        <!-- Main site navigation shown as the left-side buttons in the wireframe. -->
+        <nav class="site-navigation" aria-label="Main navigation">
+            <ul class="navigation-list">
+                <li class="navigation-item navigation-item--home">
+                    <a href="index.html" aria-current="page">Home</a>
+                </li>
+                <li class="navigation-item navigation-item--about">
+                    <a href="about.html">About Me</a>
+                </li>
+                <li class="navigation-item navigation-item--projects">
+                    <a href="projects.html">Projects</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <!-- The retro operating-system-style window from the homepage wireframe. -->
+        <section class="app-window app-window--home" aria-labelledby="window-title">
+            <div class="window-title-bar">
+                <h2 id="window-title">Home</h2>
+                <!-- The spot for window controls if we decide to add them -->
+            </div>
+
+            <div class="window-content">
+                <section class="welcome-section" aria-labelledby="welcome-heading">
+                    <h3 id="welcome-heading">Welcome!</h3>
+
+                    <p>
+                        Welcome home! Isn’t this nostalgic? These old operating systems have some aspect of
+                        originality and simplicity that can’t be achieved anymore. Anyways, feel free to explore!
+                    </p>
+
+                    <div class="home-actions">
+                        <a class="home-action home-action--about" href="about.html">About Me</a>
+                        <a class="home-action home-action--projects" href="projects.html">Projects</a>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <!-- Replace the text logo with the sytled logo when we do the css -->
+        <a class="site-logo" href="index.html" aria-label="Return to the home page">Logo</a>
+
+        <span class="current-page" aria-current="page">Home</span>
+
+         
+        <time class="site-time" datetime="00:00">Time</time>
+    </footer>
+
 </body>
+
 </html>
